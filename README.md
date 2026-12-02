@@ -1,59 +1,52 @@
-# Hi there, I'm Muhammed Aboseif! 👋  
+# Hi, I'm Muhammed Aboseif 👋
 
-## 🚀 About Me  
-I'm a **Machine Learning Engineer & AI Instructor** with a strong passion for AI innovation, MLOps, and data-driven solutions.  
-With a background in **Mechatronics Engineering** and hands-on experience in **AI/ML, deep learning, and embedded systems**, I thrive on solving real-world challenges through intelligent automation and scalable AI architectures.  
+**Mechatronics Engineer** working where mechanical design, embedded systems and machine learning meet.
+Based in Cairo, Egypt.
 
-### 🔹 Key Achievements:  
-- **97% accuracy** in text classification (BBC News Classification – AWS Capstone).  
-- **Reduced deployment latency by 30%** using MLOps best practices.  
-- **Trained 100+ students**, increasing project completion rates by 40%.  
-- **Developed a real-time ASL Reader** with **96% accuracy**.  
-- **Optimized AI chatbots and search engines**, improving customer query resolution by 35%.  
+## About me
 
-## 🏆 Experience & Projects  
-### 👨‍🏫 **Machine Learning & AI Instructor** – AMIT (10/2024–Present)  
-- Designed **hands-on AI/ML training**, integrating **MLOps and real-world applications**.  
-- Improved student **assessment scores by 30%** using interactive, practical courses.  
+- B.Sc. in Mechatronics Engineering, Higher Technological Institute (2019–2023). Graduation project graded A+.
+- Hands-on with **SOLIDWORKS**: mechanical part modeling, assemblies and drafting.
+- Troubleshooting experience across industrial control (PLCs, motor drives), embedded systems and automotive diagnostics.
+- Former **ML & AI Instructor at AMIT**: taught a cohort of 50+ learners, helping raise project completion rates by 40%.
+- Completed the **AWS Machine Learning Engineer track** at DEPI (Digital Egypt Pioneers Initiative).
 
-### 🤖 **AI Engineer** – InnovateX Solution (6/2024–10/2024)  
-- **Enhanced plant disease classification accuracy by 15%** using a ResNet-based model.  
-- **Automated PineScript-to-Python conversion**, improving trading bot performance by 10%.  
-- Built **AI-powered search engines and chatbots**, reducing response times by 35%.  
+## Experience
 
-### 🚀 **AWS Machine Learning Engineer Intern** – DEPI (4/2024–10/2024)  
-- **Reduced inference latency by 30%** through AWS SageMaker optimization.  
-- **Achieved 97% text classification accuracy** using Transformer models.  
-- **Cut model retraining time by 25%** with MLflow-based MLOps pipelines.  
+| Role | Organization | Dates |
+| --- | --- | --- |
+| Machine Learning & AI Instructor | AMIT | 12/2024 – 04/2025 |
+| AI Engineer Intern (remote) | InnovateX Solution | 06/2024 – 10/2024 |
+| Mechatronics Intern | Nureab | 02/2023 – 05/2023 |
+| Classic Control, PLC & Motor Drive Intern | HA Consulting | 06/2022 – 08/2022 |
+| Automotive Intern | El Selmy Jeep Service | 10/2021 – 01/2022 |
+| Embedded Systems Intern | Arab Tech | 07/2021 – 09/2021 |
 
-### 🔬 **Notable Projects**  
-- **Korean Drama Recommendation System** (Deployed on Hugging Face).  
-- **Real-Time American Sign Language (ASL) Reader** (96% accuracy, real-time sign-to-text).  
-- **Academic Success Prediction (Kaggle, 0.83679 Accuracy)**.  
-- **Flood Prediction Model (Kaggle, 0.86864 Accuracy)**.  
-- **Smart Compound (A+ Graduation Project)** – IoT-based smart city solution.  
+**Training:** AWS Machine Learning Engineer Track, DEPI (04/2024 – 10/2024)
 
-## 💡 What I'm Currently Up To  
-- Preparing for a **Senior Data Scientist interview at PIESHIP**.  
-- Pursuing a **Master’s in Computer Electronics & Communication at Cairo University**.  
-- Enhancing **MLOps, cloud deployment, and AI innovation** skills.  
-- Planning a **Paris vacation** to visit museums and enjoy popular shows.  
+## Selected projects
 
-## 🛠️ Technical Skills  
-**Languages:** Python, R, SQL/MySQL, Java, C/C++, Arduino C++  
-**ML Frameworks:** TensorFlow, Keras, PyTorch, Scikit-learn, Hugging Face  
-**Cloud & MLOps:** AWS (SageMaker, Lambda), MLflow, Docker, CI/CD  
-**Data Science:** Pandas, NumPy, Matplotlib, Seaborn, Apache Spark  
-**NLP & Computer Vision:** Transformers, TF-IDF, OpenCV, MediaPipe  
-**Engineering Tools:** SolidWorks, Proteus, Altium, Arduino IDE  
+| Project | What it is |
+| --- | --- |
+| RC Car with Robotic Arm | Mobile robot with a mechanical arm, designed in SOLIDWORKS and programmed in Arduino C++ to navigate, pick up an object and deliver it |
+| Smart Compound (graduation project, A+) | IoT smart-city system for garages, lighting, irrigation and waste management, built to cut energy use |
+| [Real-Time ASL Reader](https://github.com/MuhammedTariqAbdelaal/RealTime-ASL-Reader) | Co-developed sign-language-to-text system using MediaPipe hand tracking, deployed with Streamlit |
+| [BBC News Text Classification](https://github.com/MuhammedTariqAbdelaal/BBC-News-Text-Classification) | NLP classifier sorting news articles into five topics, with a live app |
+| [DEPI Capstone](https://github.com/MuhammedTariqAbdelaal/DEPI-Project) | Team project: text classification with Amazon SageMaker |
+| [K-drama Recommender](https://github.com/MuhammedTariqAbdelaal/K-drama-Recommendation-System) | Content-based recommendation system using numerical features and NLP |
+| Kaggle competitions | Flood prediction, house prices, NYC taxi trip duration, bank churn |
 
-## 📫 Connect With Me  
-- **GitHub**: [MuhammedTariqAbdelaal](https://github.com/MuhammedTariqAbdelaal)  
-- **Kaggle**: [MuhammedTariq99](https://www.kaggle.com/muhammedtariq99)  
-- **LinkedIn**: [Muhammed Tariq Aboseif](http://www.linkedin.com/in/muhammed-tariq-aboseif)  
-- **Email**: [muhammedtariq1826@gmail.com](mailto:muhammedtariq1826@gmail.com)  
+## Skills
 
----
+- **CAD & engineering:** SOLIDWORKS (parts, assemblies, drafting), Proteus, Altium, PLC logic, classic control
+- **Programming:** Python, C/C++, Arduino C++, Git
+- **Machine learning:** PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face, OpenCV, MediaPipe
+- **Cloud & deployment:** AWS SageMaker, Streamlit, Gradio, FastAPI
 
-This README is now aligned with your **latest resume** while maintaining a clean and engaging format.  
-Would you like to customize it further? 🚀  
+## Languages
+
+Arabic (native) · English (C2, EF SET) · Mandarin Chinese (HSK 3)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/muhammed-tariq-aboseif/) · [Kaggle](https://www.kaggle.com/muhammedtariq99) · muhammedtariq1826@gmail.com
